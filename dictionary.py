@@ -1,3 +1,4 @@
+// 국 영 수에 대해 3개 반복 각각 함수화 기능 함수화  
 import random
 import string
 names = [c for c in string.ascii_lowercase][:20]
